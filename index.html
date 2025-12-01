@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newsletter sign-up form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="assets/Icon.png" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" id="signup-card">
+        <div class="card__image">
+          <picture>
+            <img
+              src="assets/philip-oroni-7rMD7zh5SKo-unsplash.jpg"
+              alt="Illustration for newsletter subscription"
+            />
+          </picture>
+        </div>
+
+        <div class="card__content">
+          <h1 class="card__title">Stay updated!</h1>
+          <p class="card__subtitle">
+            Join our newsletter to get the latest updates about our products and offers.
+          </p>
+
+          <ul class="benefits">
+            <li class="benefits__item">Product discovery and building what matters</li>
+            <li class="benefits__item">Measuring to ensure updates are a success</li>
+            <li class="benefits__item">And much more, delivered to your inbox</li>
+          </ul>
+
+          <form class="form" id="subscription-form" novalidate>
+            <div class="form__field">
+              <div class="form__label-row">
+                <label for="email" class="form__label">Email address</label>
+                <span class="form__error" id="email-error" aria-live="polite"></span>
+              </div>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form__input"
+                placeholder="email@company.com"
+                required
+              />
+            </div>
+
+            <button type="submit" class="button">Subscribe to monthly newsletter</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Success dialog -->
+      <dialog class="dialog" id="success-dialog">
+        <form method="dialog" class="dialog__content">
+          <div class="dialog__icon">
+            <span>&#10003;</span>
+          </div>
+          <h2 class="dialog__title">Thanks for subscribing!</h2>
+          <p class="dialog__text">
+            A confirmation email has been sent to
+            <span class="dialog__email" id="dialog-email"></span>. Please open it and click
+            the button inside to confirm your subscription.
+          </p>
+          <button class="button dialog__button" value="close">Dismiss message</button>
+        </form>
+      </dialog>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
